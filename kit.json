@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kirby-epic-yarn-wii-toolkit",
+  "name": "Kirby's Epic Yarn Co-op Kit",
+  "system": "Wii",
+  "edition": "USA v1.0",
+  "mode": "2-4 players explore yarn worlds together",
+  "requirements": "Kirby's Epic Yarn USA v1.0 ROM, Wii emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/kirby-epic-yarn-wii-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
